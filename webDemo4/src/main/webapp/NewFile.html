@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Login</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+}
+
+.container {
+    width: 350px;
+    margin: 120px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px black;
+    text-align: center;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+}
+
+button {
+    width: 95%;
+    padding: 10px;
+    background: #1e3c72;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+a { text-decoration: none; }
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Login</h2>
+
+    <!-- ✅ THIS IS IMPORTANT -->
+    <form action="validation.jsp" method="post">
+
+        <input type="text" name="uname" placeholder="Enter Username" required><br>
+        <input type="password" name="pass" placeholder="Enter Password" required><br>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <br>
+
+    <!-- ✅ FIX LINK -->
+    <a href="register.html">Create Account</a>
+
+</div>
+
+</body>
+</html>
